@@ -1,0 +1,13 @@
+# Ignore the massive model file
+models/best_model.pkl
+*.pkl
+*.joblib
+
+# Ignore the heavy Olist datasets
+data/raw/
+*.csv
+
+# Ignore your environment
+.venv/
+__pycache__/
+.env
